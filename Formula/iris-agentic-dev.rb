@@ -1,28 +1,28 @@
 class IrisAgenticDev < Formula
   desc "MCP server connecting AI assistants to InterSystems IRIS — compile, test, debug ObjectScript without leaving the chat"
   homepage "https://github.com/intersystems-community/iris-agentic-dev"
-  version "1.8.1"
+  version "1.8.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.1/iris-agentic-dev-macos-arm64"
-      sha256 "4fce8cdaa9dac126302c98f6e6078a77a0f061f2cd81d80a440c6a7b77f18cb9"
+      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.2/iris-agentic-dev-macos-arm64"
+      sha256 "9f5a6d78a40b6fb135cb9a5d7a596b64f2902bbe59715c528b22785f2dd77153"
     end
     on_intel do
-      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.1/iris-agentic-dev-macos-x86_64"
-      sha256 "dc73f802cfa5d0b98a46bed264c6fec5a5ee805612c32f6f168d494fdab0ffb3"
+      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.2/iris-agentic-dev-macos-x86_64"
+      sha256 "a6ed1cc20ebe4402846820432516072c74efa2210c74b98e92abc99a8f939162"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.1/iris-agentic-dev-linux-aarch64"
-      sha256 "bfc8308a54a895cd203e4c483c0f83205e039480eb1ba4c1d7d3db3216edeb17"
+      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.2/iris-agentic-dev-linux-aarch64"
+      sha256 "cda2ca6277aab421225ad5577f8a106a307086e51aad35581106221eec40be22"
     end
     on_intel do
-      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.1/iris-agentic-dev-linux-x86_64"
-      sha256 "59af1c7210b8441e043a9e1fad0f0eba52336ebadf79b34955f134af680908d8"
+      url "https://github.com/intersystems-community/iris-agentic-dev/releases/download/v1.8.2/iris-agentic-dev-linux-x86_64"
+      sha256 "f441df5d4c743893787bf7da47641bfa9b869d09031b7f82cef0b79c0139ee8a"
     end
   end
 
